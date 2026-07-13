@@ -1,0 +1,28 @@
+{
+  "name": "finanzas-personales",
+  "version": "1.0.0",
+  "description": "**Finanzas Personales** es una aplicación diseñada para ayudar a los usuarios a administrar su dinero de manera sencilla y eficiente. Su objetivo es facilitar el registro de ingresos y gastos, el control del presupuesto y el seguimiento de los hábitos financieros para promover una mejor planificación económica y la toma de decisiones informadas.",
+  "main": "index.js",
+  "type": "module",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cDavid19c/finanzas-personales.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/cDavid19c/finanzas-personales/issues"
+  },
+  "homepage": "https://github.com/cDavid19c/finanzas-personales#readme",
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
+}

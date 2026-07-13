@@ -1,0 +1,16 @@
+[
+  {
+    "id": "1783786139608",
+    "fecha": "2026-07-11",
+    "descripcion": "hola",
+    "monto": 125,
+    "tipo": "ingreso"
+  },
+  {
+    "id": "1783973449356",
+    "fecha": "13/09/2026",
+    "descripcion": "hola",
+    "monto": 123,
+    "tipo": "ingreso"
+  }
+]

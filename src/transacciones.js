@@ -6,22 +6,12 @@ const rl = readline.createInterface({input, output})
 
 
 
-export async function hacerTransaccion() {
-  const id = Date.now().toString();
-  let descripcion
-  let monto
-  let tipo
+export function validarTransaccion( descripcion, monto, tipo, fecha){
   const regex = /^\d{2}\/\d{2}\/\d{4}$/;
-
-let fecha;
-
-while (true) {
-    fecha = await rl.question("Ingrese una fecha (dd/mm/yyyy): ");
-
-    // Verifica el formato
+       // Verifica el formato
     if (!regex.test(fecha)) {
         console.log("❌ Fecha inválida. Use el formato dd/mm/yyyy.");
-        continue;
+        return false;
     }
 
     // Verifica que la fecha exista
@@ -36,40 +26,28 @@ while (true) {
 
     if (!esValida) {
         console.log("❌ Esa fecha no existe.");
-        continue;
+        return false
     }
 
-    break; // Sale del bucle si todo está correcto
-}
-
-console.log("Fecha ingresada:", fecha);
-  do{
-  descripcion = await rl.question("Ingrese una descripción: ");
-  if(descripcion.trim() === ""){
+      if(descripcion.trim() === ""){
     console.log("Por favor ingrese una descripcion valida")
-  }
-  }while(descripcion.trim()==="");
-  do{
-   monto = await rl.question("Ingrese el monto: ");
-  monto = parseFloat(monto)
+    return false
+      }
+       monto = parseFloat(monto)
   if(monto < 1||isNaN(monto)){
     console.log("Valor no valido")
+    return false
   }
-}while(monto < 1||isNaN(monto));
-  do{
-  tipo = await rl.question("Ingrese el tipo de transacción (ingreso/gasto): ");
-    if(tipo!=="ingreso"&&tipo!=="gasto"){
+  if(tipo!=="ingreso"&&tipo!=="gasto"){
     console.log("Por favor ingrese un tipo valido")
+    return false
     }
-  }while(tipo!=="ingreso"&&tipo!=="gasto");
-  return {
-    id,
-    fecha,
-    descripcion,
-    monto,
-    tipo: tipo.trim().toLowerCase() // Asegura que se guarde en minúsculas y sin espacios
-  };
+
+    return true;
 }
+
+
+
 
 
 

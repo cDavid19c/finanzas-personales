@@ -127,7 +127,7 @@ Cada tarea marcada representa un entregable concreto del "Qué construir" de cad
 
 ---
 
-### Fase 2 — v0.2: Node.js y modularización (🔄 en progreso)
+### Fase 2 — v0.2: Node.js y modularización (✅ completada)
 
 | # | Tarea | Estado | Archivo |
 |---|---|---|---|
@@ -137,20 +137,20 @@ Cada tarea marcada representa un entregable concreto del "Qué construir" de cad
 | 2.4 | Separar exportación de reportes en `src/reportes.js` | ✅ | `src/reportes.js` |
 | 2.5 | `index.js` solo importa y orquesta los módulos | ✅ | `index.js` |
 | 2.6 | Script `npm start` configurado en `package.json` | ✅ | `package.json` |
-| 2.7 | Instalar `dotenv` y crear `.env` | ⬜ | `.env` |
-| 2.8 | Mover ruta del archivo de datos (`data.json`) a variable de entorno | ⬜ | `.env` + `storage.js` |
-| 2.9 | Agregar `.env` a `.gitignore` | ⬜ | `.gitignore` |
-| 2.10 | Exportar resumen mensual a `.csv` además de `.txt` | ⬜ (solo .txt) | `reportes.js` |
-| 2.11 | Manejo de errores consistente en todos los módulos | ⬜ | todos |
+| 2.7 | Instalar `dotenv` y crear `.env` | ✅ | `.env` |
+| 2.8 | Mover ruta del archivo de datos (`data.json`) a variable de entorno | ✅ | `.env` + `storage.js` |
+| 2.9 | Agregar `.env` a `.gitignore` | ✅ | `.gitignore` |
+| 2.10 | Exportar resumen mensual a `.csv` además de `.txt` | ✅ | `reportes.js` |
+| 2.11 | Manejo de errores consistente en todos los módulos | ✅ | `storage.js` |
 | 2.12 | Usar `fs/promises` en todo el proyecto (sin `fs` sync) | ✅ | `storage.js` |
 
-**Total Fase 2:** 8/12 tareas completas.
+**Total Fase 2:** 12/12 tareas completas.
 
 📦 **Commits sugeridos (en orden):**
 1. `refactor: separar lógica en módulos (transacciones, balance, reportes)` ✅
-2. `chore: configurar dotenv y variables de entorno` ⬜
-3. `feat: exportar resumen mensual a CSV` ⬜
-4. `refactor: manejo de errores consistente en todos los módulos` ⬜
+2. `chore: configurar dotenv y variables de entorno` ✅
+3. `feat: exportar resumen mensual a CSV` ✅
+4. `refactor: manejo de errores consistente en todos los módulos` ✅
 📦 **Tag al completar:** `git tag -a v0.2 -m "CLI modularizado con Node.js"`
 
 > **Observaciones del código (contexto para futuras fases/IA):**
@@ -162,41 +162,41 @@ Cada tarea marcada representa un entregable concreto del "Qué construir" de cad
 
 ---
 
-### Fase 3 — v0.3: Express y API REST (❌ no iniciada)
+### Fase 3 — v0.3: Express y API REST (✅ completada)
 
-| # | Tarea | Estado | Archivo esperado |
+| # | Tarea | Estado | Archivo |
 |---|---|---|---|
-| 3.1 | Instalar Express | ⬜ | `package.json` |
-| 3.2 | Endpoint `GET /transacciones` → 200 + JSON | ⬜ | `src/routes/transacciones.js` |
-| 3.3 | Endpoint `POST /transacciones` → 201 o 400 | ⬜ |  |
-| 3.4 | Endpoint `PUT /transacciones/:id` → 200 o 404 | ⬜ |  |
-| 3.5 | Endpoint `DELETE /transacciones/:id` → 204 o 404 | ⬜ |  |
-| 3.6 | Endpoint `GET /balance` → 200 + `{ saldo }` | ⬜ |  |
-| 3.7 | Middleware de errores global (responde 500 + JSON) | ⬜ | `src/middleware/errorHandler.js` |
-| 3.8 | Morgan para logging de requests HTTP | ⬜ | `src/index.js` |
-| 3.9 | Validación de body con express-validator o manual | ⬜ | `src/middleware/validacion.js` |
-| 3.10 | CORS básico configurado | ⬜ | `src/index.js` |
+| 3.1 | Instalar Express | ✅ | `package.json` |
+| 3.2 | Endpoint `GET /transacciones` → 200 + JSON | ✅ | `src/index.js` |
+| 3.3 | Endpoint `POST /transacciones` → 201 o 400 | ✅ | `src/index.js` |
+| 3.4 | Endpoint `PUT /transacciones/:id` → 200 o 404 | ✅ | `src/index.js` |
+| 3.5 | Endpoint `DELETE /transacciones/:id` → 204 o 404 | ✅ | `src/index.js` |
+| 3.6 | Endpoint `GET /balance` → 200 + `{ saldo }` | ✅ | `src/index.js` |
+| 3.7 | Middleware de errores global (responde 500 + JSON) | ✅ | `src/index.js` |
+| 3.8 | Morgan para logging de requests HTTP | ✅ | `src/index.js` |
+| 3.9 | Validación de body con express-validator o manual | ✅ | `src/middleware/validacion.js` |
+| 3.10 | CORS básico configurado | ✅ | `src/index.js` |
 | 3.11 | Exportar colección de Postman a `docs/` | ⬜ | `docs/finanzas-api.postman_collection.json` |
-| 3.12 | Persistencia sigue siendo data.json (temporal) | ⬜ | `src/storage.js` |
+| 3.12 | Persistencia sigue siendo data.json (temporal) | ✅ | `src/storage.js` |
 
-📦 **Commits sugeridos:**
-1. `feat: instalar Express y crear servidor HTTP básico`
-2. `feat: implementar endpoints CRUD de transacciones`
-3. `feat: middleware de errores global y logging con morgan`
-4. `feat: validación de body y configuración CORS`
+📦 **Commits sugeridos (en orden):**
+1. `feat: instalar Express y crear servidor HTTP básico` ✅
+2. `feat: implementar endpoints CRUD de transacciones` ✅
+3. `feat: middleware de errores global y logging con morgan` ✅
+4. `feat: validación de body y configuración CORS` ✅
 📦 **Tag al completar:** `git tag -a v0.3 -m "API REST con Express"`
 
 ---
 
-### Fase 4 — v0.4: SQL y PostgreSQL (❌ no iniciada)
+### Fase 4 — v0.4: SQL y PostgreSQL (🔄 en progreso)
 
 | # | Tarea | Estado | Archivo esperado |
 |---|---|---|---|
-| 4.1 | Instalar PostgreSQL local o Neon/Supabase | ⬜ | — |
+| 4.1 | Instalar PostgreSQL local o Neon/Supabase | ✅ | Neon cloud |
 | 4.2 | Diseñar esquema en dbdiagram.io | ⬜ | `docs/esquema-bd.png` |
-| 4.3 | Crear tabla `usuarios` con DDL del Apéndice D | ⬜ | migración SQL |
-| 4.4 | Crear tabla `transacciones` con DDL del Apéndice D | ⬜ | migración SQL |
-| 4.5 | Crear índice en `(usuario_id, fecha)` | ⬜ | migración SQL |
+| 4.3 | Crear tabla `usuarios` con DDL del Apéndice D | ✅ | migración SQL |
+| 4.4 | Crear tabla `transacciones` con DDL del Apéndice D | ✅ | migración SQL |
+| 4.5 | Crear índice en `(usuario_id, fecha)` | ✅ | migración SQL |
 | 4.6 | Insertar usuario de prueba (demo@test.com) | ⬜ | script seed |
 | 4.7 | Instalar driver `pg` y configurar pool de conexiones | ⬜ | `src/db/pool.js` |
 | 4.8 | Migrar endpoint GET /transacciones a PostgreSQL | ⬜ | `src/repositories/transaccionRepository.js` |
@@ -208,10 +208,41 @@ Cada tarea marcada representa un entregable concreto del "Qué construir" de cad
 | 4.14 | Usar parámetros preparados ($1, $2) para evitar SQL injection | ⬜ |  |
 
 📦 **Commits sugeridos:**
-1. `feat: crear esquema PostgreSQL (usuarios + transacciones + índices)`
-2. `feat: migrar API de persistencia JSON a PostgreSQL`
-3. `feat: balance con SQL SUM y parámetros preparados`
+1. `feat: crear esquema PostgreSQL (usuarios + transacciones + índices)` ⬜
+2. `feat: migrar API de persistencia JSON a PostgreSQL` ⬜
+3. `feat: balance con SQL SUM y parámetros preparados` ⬜
 📦 **Tag al completar:** `git tag -a v0.4 -m "API con PostgreSQL"`
+
+> **DDL de la base de datos creada en Neon:**
+> ```sql
+> CREATE TABLE usuarios (
+>   id            SERIAL       PRIMARY KEY,
+>   email         VARCHAR(255) UNIQUE NOT NULL,
+>   password_hash VARCHAR(255) NOT NULL,
+>   nombre        VARCHAR(100) DEFAULT '',
+>   rol           VARCHAR(20)  DEFAULT 'usuario',
+>   activo        BOOLEAN      DEFAULT true,
+>   moneda_preferida VARCHAR(3) DEFAULT 'MXN',
+>   zona_horaria  INTEGER      DEFAULT -6,
+>   created_at    TIMESTAMP    DEFAULT NOW(),
+>   updated_at    TIMESTAMP    DEFAULT NOW()
+> );
+>
+> CREATE TABLE transacciones (
+>   id            SERIAL        PRIMARY KEY,
+>   usuario_id    INTEGER       NOT NULL REFERENCES usuarios(id) ON DELETE CASCADE,
+>   tipo          VARCHAR(10)   NOT NULL CHECK (tipo IN ('ingreso', 'gasto')),
+>   monto         DECIMAL(12,2) NOT NULL CHECK (monto > 0),
+>   descripcion   VARCHAR(255)  NOT NULL,
+>   fecha         DATE          NOT NULL,
+>   categoria_id  INTEGER,
+>   notas         TEXT,
+>   created_at    TIMESTAMP     DEFAULT NOW()
+> );
+>
+> CREATE INDEX idx_transacciones_usuario_fecha
+> ON transacciones(usuario_id, fecha);
+> ```
 
 ---
 
@@ -1465,7 +1496,7 @@ Usá el Apéndice D como referencia del producto final. Usá la sección "Progre
 
 ### Cómo analizar el código del alumno
 
-Cuando el alumno te muestre su código (porque lo pegó en el chat):
+Cuando el alumno te muestre su código:
 
 1. **Primero, encontrá algo positivo.** "Bien, estás usando async/await correctamente", "Me gusta que separaste la persistencia en un módulo".
 2. **Señalá los problemas por orden de gravedad:**

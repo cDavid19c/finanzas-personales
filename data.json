@@ -2,8 +2,8 @@
   {
     "id": "1783786139608",
     "fecha": "2026-07-11",
-    "descripcion": "hola",
-    "monto": 125,
+    "descripcion": "Compra de teclado",
+    "monto": 85,
     "tipo": "ingreso"
   },
   {
@@ -12,5 +12,12 @@
     "descripcion": "hola",
     "monto": 123,
     "tipo": "ingreso"
+  },
+  {
+    "id": "1784332682411",
+    "fecha": "17/07/2026",
+    "descripcion": "Compra de teclado",
+    "tipo": "ingreso",
+    "monto": 85
   }
 ]

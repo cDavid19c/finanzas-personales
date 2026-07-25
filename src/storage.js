@@ -3,8 +3,12 @@ import "dotenv/config"
 const RUTA_ARCHIVO = process.env.DATA_FILE
 
 async function guardarDatos(datos) {
-  const informacion = JSON.stringify(datos, null, 2);
-  await writeFile(RUTA_ARCHIVO, informacion);
+ try {
+    const informacion = JSON.stringify(datos, null, 2);
+    await writeFile(RUTA_ARCHIVO, informacion);
+  } catch (error) {
+    console.error("Error al guardar datos:", error.message)
+  }
 }
 
 async function cargarDatos() {
@@ -30,7 +34,12 @@ async function cargarDatos() {
   }
 }
 async function guardarReporte(nombreArchivo, contenidoTexto){
+try {
     await writeFile(nombreArchivo, contenidoTexto, "utf8")
+  } catch (error) {
+    console.error("Error al guardar reporte:", error.message)
+  }
+
 }
 
 export { guardarDatos, cargarDatos, guardarReporte };
